@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Compassion and Emptiness, mapped</title>
+<meta name="description" content="An explainer for Bhikkhu Anālayo's Compassion and Emptiness in Early Buddhist Meditation (Windhorse, 2015): eight chapters, from the four divine abodes through the gradual entry into emptiness, with models, diagrams and practices." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="paper.css" />
+<script>try{var m=localStorage.getItem('aitools-mode')||localStorage.getItem('llm-judges-mode');if(m==='tech'||m==='eli5')document.documentElement.setAttribute('data-'+m,'on')}catch(e){}</script>
+<style>
+  main{max-width:960px}
+  .hero{padding:24px 0 8px}
+  .hero h1{font-size:clamp(32px,5.5vw,52px);line-height:1.05;margin:10px 0 14px;letter-spacing:-.01em}
+  .hero .sub{font-size:18px;color:var(--ink-dim);max-width:760px;line-height:1.55}
+  .answer{margin:28px 0 6px;padding:20px 24px;border-left:3px solid var(--off);background:var(--panel);
+    border-radius:0 12px 12px 0;color:var(--ink-mid);font-size:16.5px;line-height:1.6;max-width:780px}
+  .answer b{color:var(--ink)}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:26px 0 8px}
+  .fact{border:1px solid var(--line-soft);border-radius:8px;padding:12px 14px}
+  .fact .k{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim)}
+  .fact .v{font-size:17px;font-weight:600;margin-top:4px}
+  .rungs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:22px 0 4px}
+  .rungs a{display:block;border:1px solid var(--line-soft);border-radius:8px;padding:10px 12px;text-decoration:none;color:var(--ink)}
+  .rungs a:hover{border-color:var(--def)}
+  .rungs .n{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:var(--off-bright)}
+  .rungs a.c .n{color:var(--def)}
+  .rungs b{display:block;font-size:14px;margin-top:3px;line-height:1.3}
+  section{padding:56px 0;border-bottom:1px solid var(--line-soft);scroll-margin-top:64px}
+  section:last-of-type{border-bottom:none}
+  .arc-head{display:flex;align-items:baseline;gap:14px;margin:0 0 6px;flex-wrap:wrap}
+  .arc-head .idx{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;color:var(--ink-dim)}
+  .arc-head h2{margin:0;font-size:26px}
+  .arc-sub{color:var(--ink-dim);margin:0 0 22px;max-width:720px}
+  .row{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--line-soft);align-items:start;scroll-margin-top:72px}
+  .row:first-of-type{border-top:none}
+  .row .num{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--ink-dim);padding-top:3px}
+  .row .name{font-weight:600;font-size:17px;line-height:1.3}
+  .row .name a{color:var(--ink)}
+  .row .meta{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-dim);margin:4px 0 6px;display:flex;flex-wrap:wrap;gap:10px}
+  .row .meta a{color:var(--ink-dim)}
+  .row .desc{color:var(--ink-dim);font-size:14.5px;line-height:1.55}
+  .amber .row .name a:hover{color:var(--off)} .cyan .row .name a:hover{color:var(--def)}
+  .check{width:16px;height:16px;border:1px solid var(--ink-dim);border-radius:4px;display:inline-block;vertical-align:-3px;margin-right:6px;cursor:pointer;background:transparent}
+  .check.on{background:var(--off);border-color:var(--off)}
+  .cyan .check.on{background:var(--def);border-color:var(--def)}
+  .links{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+  .links a{display:block;border:1px solid var(--line-soft);border-radius:8px;padding:12px 14px;color:var(--ink);text-decoration:none}
+  .links a:hover{border-color:var(--def)}
+  .links a b{display:block;font-size:15px;margin-bottom:3px}
+  .links a span{font-size:13px;color:var(--ink-dim)}
+  .progress{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-dim);margin-top:8px}
+  figure.arc{margin:18px 0 0}
+  figure.arc svg{display:block;width:100%;max-width:680px;height:auto;color:var(--ink)}
+  figure.arc figcaption{color:var(--ink-dim);font-size:14px;line-height:1.55;max-width:720px;margin-top:10px}
+  @media (max-width:560px){.row{grid-template-columns:34px 1fr;gap:10px}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <div class="brand"><span class="dot"></span>COMPASSION&nbsp;&amp;&nbsp;EMPTINESS&nbsp;//&nbsp;FIELD&nbsp;MAP</div>
+  <a class="front-door" href="https://idvorkin-ai-tools.github.io/">&larr; Front Door</a>
+</div></header>
+<main>
+  <div class="hero">
+    <div class="eyebrow"><span class="box wb mono">COMPASSION &amp; EMPTINESS &middot; THE MAP</span><span class="mono">eight chapters &middot; three arcs &middot; one route through meditation</span></div>
+    <h1>Compassion and Emptiness, mapped</h1>
+    <p class="sub">A chapter-by-chapter explainer for Bhikkhu Anālayo's <i>Compassion and Emptiness in Early Buddhist Meditation</i>. Anālayo reads the Pāli discourses next to their Chinese, Sanskrit and Tibetan parallels, and writes for people who sit. Each page here says what a chapter argues, names the models worth carrying to the cushion, draws the mechanism, and ends with one practice to try.</p>
+    <div class="tldr plain-only"><b>In short &mdash;</b> the book teaches two practices that usually live in different schools and shows they are one path. You first train compassion and the three attitudes that keep it healthy until the mind feels boundless. That boundlessness becomes the doorway to a step-by-step emptying of perception: space, then the knowing mind, then the seeing that nothing in it is a self.</div>
+    <div class="tldr tech-only"><b>Technical &mdash;</b> the spine of the book is two discourses read through their Madhyama-āgama parallels: the Karajakāya-sutta, on radiating the four brahmavihāras until the mind is boundless, and the Cūḷasuññata-sutta, on a gradual entry into emptiness that replaces each perception with a subtler one and notes what each is empty of. Anālayo's claim is that boundless equanimity hands over to the perception of infinite space, so the two texts join into a single sitting (Chapter VII).</div>
+    <div class="tldr eli5-only"><b>ELI5 &mdash;</b> first you practise wishing everyone well, in every direction, until the wish has no edges. Then you notice the wide-open room that wish filled, then the mind that notices the room, then that none of it belongs to anybody. Kindness opens the door, and emptiness is what you find on the other side.</div>
+
+    <div class="answer">
+      <b>What is this book for?</b> It is a practice manual built on scholarship. Chapters I to III ask what early Buddhist compassion is, how it sits among the four divine abodes, and what maturing it yields (<a class="lnk" href="#compassion">Arc 1</a>). Chapters IV to VI walk the gradual entry into emptiness from matter through mind to self (<a class="lnk" href="#emptiness">Arc 2</a>). Chapter VII joins the two into one sitting, and Chapter VIII gives Anālayo's translations of the three discourses everything rests on (<a class="lnk" href="#practice">Arc 3</a>).
+    </div>
+
+    <div class="facts">
+      <div class="fact"><div class="k">Author</div><div class="v">Bhikkhu Anālayo</div></div>
+      <div class="fact"><div class="k">Published</div><div class="v"><a class="lnk" href="https://www.windhorsepublications.com/product/compassion-and-emptiness-in-early-buddhist-meditation/" target="_blank" rel="noopener">Windhorse, 2015</a></div></div>
+      <div class="fact"><div class="k">Free PDF</div><div class="v"><a class="lnk" href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf" target="_blank" rel="noopener">Univ. of Hamburg &#8599;</a></div></div>
+      <div class="fact"><div class="k">Chapters</div><div class="v">8, in three arcs</div></div>
+      <div class="fact"><div class="k">Reader</div><div class="v">someone who sits and has not read the book</div></div>
+    </div>
+
+    <div class="rungs" aria-label="The arcs">
+      <a href="#compassion"><span class="n">ARC 1 &middot; CH I&ndash;III</span><b>Compassion</b></a>
+      <a href="#emptiness" class="c"><span class="n">ARC 2 &middot; CH IV&ndash;VI</span><b>Emptiness</b></a>
+      <a href="#practice" class="c"><span class="n">ARC 3 &middot; CH VII&ndash;VIII</span><b>Practice and sources</b></a>
+      <a href="#route"><span class="n">PICTURE</span><b>The route in one diagram</b></a>
+    </div>
+    <p class="progress" id="progress">Tick a chapter when you have read it; this browser remembers.</p>
+  </div>
+
+  <section id="route">
+    <div class="arc-head"><span class="idx">THE ROUTE</span><h2>From compassion to emptiness</h2></div>
+    <p class="arc-sub">The whole book in one picture. Read it top to bottom: each step is a perception or attitude held until it is steady, then exchanged for a subtler one. The hinge is in the middle, where boundless equanimity becomes boundless space.</p>
+    <figure class="arc">
+      <svg viewBox="0 0 640 724" role="img" aria-labelledby="route-t route-d" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Sans, sans-serif">
+        <title id="route-t">The book's route from compassion to emptiness</title>
+        <desc id="route-d">A vertical ladder of eleven steps. Amber steps: a ground of ethics and a clear mind, then benevolence, compassion, sympathetic joy and equanimity, each radiated until boundless. The hinge step, infinite space, is drawn in both colours. Cyan steps: infinite consciousness, nothingness, neither-perception-nor-non-perception (dashed, found only in the Pāli version), signlessness, and the realization of emptiness, where the mind is empty of the influxes.</desc>
+        <defs>
+          <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--ink-dim)"/></marker>
+        </defs>
+        <!-- brackets -->
+        <g style="stroke-width:2;fill:none">
+          <path d="M44,22 L34,22 L34,318 L44,318" style="stroke:var(--off)"/>
+          <path d="M44,342 L34,342 L34,702 L44,702" style="stroke:var(--def)"/>
+        </g>
+        <text transform="translate(22 170) rotate(-90)" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2" style="fill:var(--off)">COMPASSION &#183; CH I&#8211;III</text>
+        <text transform="translate(22 522) rotate(-90)" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2" style="fill:var(--def)">EMPTINESS &#183; CH IV&#8211;VI</text>
+        <!-- arrows between steps -->
+        <g style="stroke:var(--ink-dim);stroke-width:1.5" marker-end="url(#ah)">
+          <line x1="230" y1="64" x2="230" y2="82"/><line x1="230" y1="128" x2="230" y2="146"/>
+          <line x1="230" y1="192" x2="230" y2="210"/><line x1="230" y1="256" x2="230" y2="274"/>
+          <line x1="230" y1="320" x2="230" y2="338"/><line x1="230" y1="384" x2="230" y2="402"/>
+          <line x1="230" y1="448" x2="230" y2="466"/><line x1="230" y1="512" x2="230" y2="530"/>
+          <line x1="230" y1="576" x2="230" y2="594"/><line x1="230" y1="640" x2="230" y2="658"/>
+        </g>
+        <!-- steps -->
+        <g font-size="16" style="fill:var(--ink)">
+          <rect x="60" y="20" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--off);stroke-opacity:.5"/>
+          <text x="76" y="47">Ground: ethics, a clear mind</text>
+          <rect x="60" y="84" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--off)"/>
+          <text x="76" y="111">Mettā &#183; benevolence</text>
+          <rect x="60" y="148" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--off);stroke-width:2.5"/>
+          <text x="76" y="175" font-weight="600">Karuṇā &#183; compassion</text>
+          <rect x="60" y="212" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--off)"/>
+          <text x="76" y="239">Muditā &#183; sympathetic joy</text>
+          <rect x="60" y="276" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--off)"/>
+          <text x="76" y="303">Upekkhā &#183; equanimity</text>
+          <rect x="60" y="340" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--def);stroke-width:2.5"/>
+          <rect x="60" y="340" width="6" height="44" style="fill:var(--off)"/>
+          <text x="76" y="367" font-weight="600">Infinite space &#183; the hinge</text>
+          <rect x="60" y="404" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--def)"/>
+          <text x="76" y="431">Infinite consciousness</text>
+          <rect x="60" y="468" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--def)"/>
+          <text x="76" y="495">Nothingness: no self, nothing mine</text>
+          <rect x="60" y="532" width="340" height="44" rx="8" style="fill:none;stroke:var(--def);stroke-dasharray:5 4;stroke-opacity:.7"/>
+          <text x="76" y="559" style="fill:var(--ink-dim)">Neither-perception-nor-non-perc.</text>
+          <rect x="60" y="596" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--def)"/>
+          <text x="76" y="623">Signlessness: no reference point</text>
+          <rect x="60" y="660" width="340" height="44" rx="8" style="fill:var(--panel);stroke:var(--def);stroke-width:2.5"/>
+          <text x="76" y="687" font-weight="600">Realization: empty of the influxes</text>
+        </g>
+        <!-- chapter refs inside steps -->
+        <g font-family="IBM Plex Mono, monospace" font-size="12" text-anchor="end" style="fill:var(--ink-dim)">
+          <text x="390" y="47">I, VII</text><text x="390" y="111">II</text><text x="390" y="175">I</text>
+          <text x="390" y="239">II</text><text x="390" y="303">II</text><text x="390" y="367">III, IV</text>
+          <text x="390" y="431">V</text><text x="390" y="495">VI</text><text x="390" y="559">VI</text>
+          <text x="390" y="623">VI</text><text x="390" y="687">VI</text>
+        </g>
+        <!-- side notes -->
+        <g font-size="13.5" style="fill:var(--ink-mid)">
+          <path d="M408,88 L418,88 L418,316 L408,316" style="fill:none;stroke:var(--off);stroke-width:1.5"/>
+          <text x="428" y="168">Each abode is radiated</text>
+          <text x="428" y="186">front, right, back, left,</text>
+          <text x="428" y="204">above and below, until</text>
+          <text x="428" y="222">it has no boundary.</text>
+          <text x="428" y="242" font-family="IBM Plex Mono, monospace" font-size="11.5" style="fill:var(--ink-dim)">CH III &#183; VII.3</text>
+
+          <rect x="428" y="330" width="200" height="64" rx="8" style="fill:none;stroke:var(--ink-dim);stroke-dasharray:4 4"/>
+          <text x="440" y="352">The sutta's own way in:</text>
+          <text x="440" y="370">village &#8594; forest &#8594; earth</text>
+          <text x="440" y="387" font-family="IBM Plex Mono, monospace" font-size="11.5" style="fill:var(--ink-dim)">CH IV</text>
+          <line x1="428" y1="362" x2="404" y2="362" style="stroke:var(--ink-dim);stroke-width:1.5" marker-end="url(#ah)"/>
+
+          <text x="428" y="550">In the Pāli version only;</text>
+          <text x="428" y="568">the Chinese parallels skip it.</text>
+
+          <text x="428" y="668">Every step above is made</text>
+          <text x="428" y="686">by the mind and ends;</text>
+          <text x="428" y="704">seeing that is what frees.</text>
+        </g>
+      </svg>
+      <figcaption>The amber half is Arc 1; the cyan half is Arc 2. Chapter VII walks this route in a single sitting, going straight from boundless equanimity to infinite space, because the divine abodes have already unified the mind that the sutta's opening steps (village, forest, earth) exist to settle. Roman numerals are chapters.</figcaption>
+    </figure>
+  </section>
+
+  <section id="compassion" class="amber">
+    <div class="arc-head"><span class="idx">ARC 1</span><h2>Compassion</h2></div>
+    <p class="arc-sub">What early Buddhist compassion is, what keeps it healthy, and what it leads to when it matures. After this arc you can say why compassion is a wish and not shared pain, and how a boundless mind opens onto emptiness.</p>
+    <div class="row" id="ch01"><div class="num"><span class="check" data-p="ch01"></span>01</div><div><div class="name"><a href="parts/ch01.html">Cultivating Compassion</a></div><div class="meta"><span>Chapter I &middot; pp. 5&ndash;27</span><a href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf#page=17" target="_blank" rel="noopener">PDF &#8599;</a></div><div class="desc">Compassion as the wish that others be free of suffering, not as feeling their pain. It shows up in conduct as ethics and as teaching, can be served by going into seclusion, and in meditation becomes a joyful radiation in every direction with no single person as its object.</div></div></div>
+    <div class="row" id="ch02"><div class="num"><span class="check" data-p="ch02"></span>02</div><div><div class="name"><a href="parts/ch02.html">Compassion Contextualized</a></div><div class="meta"><span>Chapter II &middot; pp. 28&ndash;49</span><a href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf#page=40" target="_blank" rel="noopener">PDF &#8599;</a></div><div class="desc">Compassion is one of four divine abodes (brahmavihāras) and goes wrong on its own. Benevolence lived in daily kindness grounds it, sympathetic joy keeps it from condescension, and equanimity keeps it from a need to fix everything. Includes how to meet aggression.</div></div></div>
+    <div class="row" id="ch03"><div class="num"><span class="check" data-p="ch03"></span>03</div><div><div class="name"><a href="parts/ch03.html">Maturing Compassion</a></div><div class="meta"><span>Chapter III &middot; pp. 50&ndash;74</span><a href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf#page=62" target="_blank" rel="noopener">PDF &#8599;</a></div><div class="desc">What the boundless radiation yields: a temporary liberation of the mind without needing full absorption, protection from the pull of past karma, and a weakening of desire and aversion. It becomes a path to awakening when joined with insight through the awakening factors, and its peak, infinite space, leads into emptiness.</div></div></div>
+  </section>
+
+  <section id="emptiness" class="cyan">
+    <div class="arc-head"><span class="idx">ARC 2</span><h2>Emptiness</h2></div>
+    <p class="arc-sub">The gradual entry into emptiness of the Cūḷasuññata-sutta, one perception at a time, in three stages: matter, mind, self. After this arc you can say what "empty" means in the early texts and what each step is empty of.</p>
+    <div class="row" id="ch04"><div class="num"><span class="check" data-p="ch04"></span>04</div><div><div class="name"><a href="parts/ch04.html">Empty Matter</a></div><div class="meta"><span>Chapter IV &middot; pp. 75&ndash;99</span><a href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf#page=87" target="_blank" rel="noopener">PDF &#8599;</a></div><div class="desc">"Empty" as a quality, not a thing: everything is empty of a self. Then the first steps of the gradual entry, from the people around you to forest, to earth as bare solidity, to infinite space, so that matter stops looking solid. Closes on why this sits easily with compassion.</div></div></div>
+    <div class="row" id="ch05"><div class="num"><span class="check" data-p="ch05"></span>05</div><div><div class="name"><a href="parts/ch05.html">Empty Mind</a></div><div class="meta"><span>Chapter V &middot; pp. 100&ndash;123</span><a href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf#page=112" target="_blank" rel="noopener">PDF &#8599;</a></div><div class="desc">Infinite consciousness, and what it shows about how the mind shapes its world; consciousness as a conditioned flow leaning on name-and-form; the Bāhiya instruction ("in the seen, just the seen"); and the Mahāsuññata-sutta's way of carrying emptiness into walking, thinking and talking.</div></div></div>
+    <div class="row" id="ch06"><div class="num"><span class="check" data-p="ch06"></span>06</div><div><div class="name"><a href="parts/ch06.html">Empty of Self</a></div><div class="meta"><span>Chapter VI &middot; pp. 124&ndash;150</span><a href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf#page=136" target="_blank" rel="noopener">PDF &#8599;</a></div><div class="desc">The last steps: nothingness as seeing that nothing is a self or belongs to one, the imperturbable, the Pāli-only stage of neither-perception-nor-non-perception, and signlessness. Every one of them is still made by the mind; liberation comes from not delighting in them, not from reaching them.</div></div></div>
+  </section>
+
+  <section id="practice" class="cyan">
+    <div class="arc-head"><span class="idx">ARC 3</span><h2>Practice and sources</h2></div>
+    <p class="arc-sub">The route as instructions, then the texts it comes from. After this arc you can run the whole sequence in a sitting and check it against Anālayo's translations.</p>
+    <div class="row" id="ch07"><div class="num"><span class="check" data-p="ch07"></span>07</div><div><div class="name"><a href="parts/ch07.html">Practical Instructions</a></div><div class="meta"><span>Chapter VII &middot; pp. 151&ndash;169</span><a href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf#page=163" target="_blank" rel="noopener">PDF &#8599;</a></div><div class="desc">One full sitting: clear the hindrances, arouse and radiate each divine abode until it is boundless, pass from boundless equanimity to infinite space, then on through consciousness, nothingness and signlessness. Each step comes with a daily-life counterpart and a way back after distraction.</div></div></div>
+    <div class="row" id="ch08"><div class="num"><span class="check" data-p="ch08"></span>08</div><div><div class="name"><a href="parts/ch08.html">Translations</a></div><div class="meta"><span>Chapter VIII &middot; pp. 170&ndash;189</span><a href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf#page=182" target="_blank" rel="noopener">PDF &#8599;</a></div><div class="desc">Anālayo's translations of the Madhyama-āgama parallels to the three discourses the book leans on: the Karajakāya-sutta (boundless radiation and old karma), the Cūḷasuññata-sutta (the gradual entry) and the Mahāsuññata-sutta (emptiness in daily activity). How to read them as meditation manuals.</div></div></div>
+  </section>
+
+  <section id="related">
+    <div class="arc-head"><span class="idx">RELATED</span><h2>Related</h2></div>
+    <div class="links">
+      <a href="https://idvork.in/sublime"><b>Training the sublime states</b><span>Igor's post on practising the four brahmavihāras, the same divine abodes as Arc 1.</span></a>
+      <a href="https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/compassionemptiness.pdf" target="_blank" rel="noopener"><b>The book, free PDF</b><span>Hosted by the University of Hamburg. Every chapter page links into it by page.</span></a>
+      <a href="https://www.windhorsepublications.com/product/compassion-and-emptiness-in-early-buddhist-meditation/" target="_blank" rel="noopener"><b>Windhorse Publications</b><span>The publisher's page for the print edition.</span></a>
+      <a href="https://idvorkin-ai-tools.github.io/"><b>The Front Door</b><span>The index of explainer sites.</span></a>
+    </div>
+  </section>
+</main>
+<footer>
+  An unofficial explainer of Bhikkhu Anālayo, <i>Compassion and Emptiness in Early Buddhist Meditation</i> (Windhorse, 2015), compiled December 2026. Every page explains in its own words and links to the free PDF by page; quotes are short and cited. Part of <a href="https://idvorkin-ai-tools.github.io/">the field maps</a>.
+</footer>
+<script>
+(function(){
+  var boxes = document.querySelectorAll('.check');
+  var key = 'compassion-emptiness-map-read';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) { state = {}; }
+  function save(){ try { localStorage.setItem(key, JSON.stringify(state)); } catch(e){} }
+  function paint(){
+    var done = 0;
+    boxes.forEach(function(b){
+      if (state[b.dataset.p]) { b.classList.add('on'); b.setAttribute('aria-pressed','true'); done++; }
+      else { b.classList.remove('on'); b.setAttribute('aria-pressed','false'); }
+    });
+    var el = document.getElementById('progress');
+    if (el) el.textContent = done === 0
+      ? 'Tick a chapter when you have read it; this browser remembers.'
+      : done + ' of ' + boxes.length + ' chapters read.';
+  }
+  boxes.forEach(function(b){
+    b.setAttribute('role','button');
+    b.setAttribute('tabindex','0');
+    b.setAttribute('aria-label','Mark ' + b.dataset.p + ' as read');
+    b.addEventListener('click', function(e){ e.preventDefault(); state[b.dataset.p] = !state[b.dataset.p]; save(); paint(); });
+    b.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); b.click(); } });
+  });
+  paint();
+})();
+</script>
+<script src="nav.js" defer></script>
+<!-- Private comments mode, inert unless ?annotate=1 (see assets/annotate.js in idvorkin-ai-tools.github.io) -->
+<script src="https://idvorkin-ai-tools.github.io/assets/annotate.js" defer></script>
+<script src="https://idvorkin-ai-tools.github.io/assets/analytics.js" defer></script>
+<script src="https://idvorkin-ai-tools.github.io/assets/terms.js" defer></script>
+</body>
+</html>
