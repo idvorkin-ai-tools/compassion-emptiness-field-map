@@ -326,4 +326,4 @@ details.paras-fold>summary{cursor:pointer}
 details.paras-fold .sub h3{font-size:1rem;margin:1.4rem 0 .4rem}
 details.paras-fold ol.paras{padding-left:1.4rem}
 details.paras-fold ol.paras li{margin:.35rem 0}
-details.paras-fold a.pg{font:12px/1 "IBM Plex Mono",monospace;text-decoration:none;border:1px solid currentColor;border-radius:4px;padding:1px 4px;margin-right:.35rem;white-space:nowrap;opacity:.8}
+main a.pg{font:12px/1 "IBM Plex Mono",monospace;text-decoration:none;border:1px solid currentColor;border-radius:4px;padding:1px 4px;margin-right:.35rem;white-space:nowrap;opacity:.8}
